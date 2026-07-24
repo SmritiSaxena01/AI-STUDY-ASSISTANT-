@@ -1,0 +1,18 @@
+# Core dependencies
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# API and web
+requests>=2.31.0
+httpx>=0.24.0
+
+# Utilities
+pyyaml>=6.0
